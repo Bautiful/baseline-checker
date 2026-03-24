@@ -1,0 +1,10 @@
+﻿device_name,vendor,status,count
+10.80.17.1_20260323_165018,cisco,PASS,3
+10.80.17.1_20260323_165018,cisco,FAIL,1
+10.80.17.1_20260323_165018,cisco,SKIP,1
+10.83.21.100_2026-03-23_16_02_17,cisco,PASS,2
+10.83.21.100_2026-03-23_16_02_17,cisco,FAIL,2
+10.83.21.100_2026-03-23_16_02_17,cisco,SKIP,1
+requirements,unknown,PASS,1
+requirements,unknown,FAIL,1
+requirements,unknown,SKIP,3

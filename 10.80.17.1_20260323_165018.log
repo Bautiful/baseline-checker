@@ -1,0 +1,3162 @@
+[2026-03-23 16:50:18] [INFO] 使用指定配置文件: cisco_ios.txt
+[2026-03-23 16:50:18] [INFO] 加载了 7 条命令
+[2026-03-23 16:50:18] [INFO] 开始连接设备...
+[2026-03-23 16:50:19] [INFO] 连接成功
+[2026-03-23 16:50:19] [INFO] 开始执行 7 条命令...
+[2026-03-23 16:50:19] [INFO] ============================================================
+[2026-03-23 16:50:19] [INFO] >>> 命令 [1/7]: ter len 0
+[2026-03-23 16:50:20] [INFO] <<< 输出: (无输出)
+[2026-03-23 16:50:20] [INFO] ------------------------------------------------------------
+[2026-03-23 16:50:21] [INFO] >>> 命令 [2/7]: sh ver
+[2026-03-23 16:50:22] [INFO] <<< 输出:
+Cisco IOS XE Software, Version 16.06.06
+Cisco IOS Software [Everest], Catalyst L3 Switch Software (CAT9K_IOSXE), Version 16.6.6, RELEASE SOFTWARE (fc1)
+Technical Support: http://www.cisco.com/techsupport
+Copyright (c) 1986-2019 by Cisco Systems, Inc.
+Compiled Thu 11-Apr-19 03:51 by mcpre
+
+
+Cisco IOS-XE software, Copyright (c) 2005-2019 by cisco Systems, Inc.
+All rights reserved.  Certain components of Cisco IOS-XE software are
+licensed under the GNU General Public License ("GPL") Version 2.0.  The
+software code licensed under GPL Version 2.0 is free software that comes
+with ABSOLUTELY NO WARRANTY.  You can redistribute and/or modify such
+GPL code under the terms of GPL Version 2.0.  For more details, see the
+documentation or "License Notice" file accompanying the IOS-XE software,
+or the applicable URL provided on the flyer accompanying the IOS-XE
+software.
+
+
+ROM: IOS-XE ROMMON
+BOOTLDR: System Bootstrap, Version 16.8.1r [FC4], RELEASE SOFTWARE (P)
+
+WW4M5PUBSW1 uptime is 6 years, 29 weeks, 4 days, 2 hours, 59 minutes
+Uptime for this control processor is 6 years, 29 weeks, 4 days, 3 hours, 1 minute
+System returned to ROM by PowerOn
+System restarted at 13:50:38 GMT Fri Aug 30 2019
+System image file is "flash:packages.conf"
+Last reload reason: PowerOn
+
+
+
+This product contains cryptographic features and is subject to United
+States and local country laws governing import, export, transfer and
+use. Delivery of Cisco cryptographic products does not imply
+third-party authority to import, export, distribute or use encryption.
+Importers, exporters, distributors and users are responsible for
+compliance with U.S. and local country laws. By using this product you
+agree to comply with applicable laws and regulations. If you are unable
+to comply with U.S. and local laws, return this product immediately.
+
+A summary of U.S. laws governing Cisco cryptographic products may be found at:
+http://www.cisco.com/wwl/export/crypto/tool/stqrg.html
+
+If you require further assistance please contact us by sending email to
+export@cisco.com.
+
+
+Technology Package License Information: 
+
+-----------------------------------------------------------------
+Technology-package                   Technology-package
+Current             Type             Next reboot  
+------------------------------------------------------------------
+network-essentials  Permanent        network-essentials
+dna-essentials      Subscription     dna-essentials
+
+cisco C9300-48T (X86) processor with 1392597K/6147K bytes of memory.
+Processor board ID FOC2322U0Z4
+4 Virtual Ethernet interfaces
+312 Gigabit Ethernet interfaces
+48 Ten Gigabit Ethernet interfaces
+12 Forty Gigabit Ethernet interfaces
+2048K bytes of non-volatile configuration memory.
+8388608K bytes of physical memory.
+1638400K bytes of Crash Files at crashinfo:.
+11264000K bytes of Flash at flash:.
+0K bytes of WebUI ODM Files at webui:.
+1638400K bytes of Crash Files at crashinfo-2:.
+11264000K bytes of Flash at flash-2:.
+1638400K bytes of Crash Files at crashinfo-3:.
+11264000K bytes of Flash at flash-3:.
+1638400K bytes of Crash Files at crashinfo-4:.
+11264000K bytes of Flash at flash-4:.
+1638400K bytes of Crash Files at crashinfo-5:.
+11264000K bytes of Flash at flash-5:.
+1638400K bytes of Crash Files at crashinfo-6:.
+11264000K bytes of Flash at flash-6:.
+
+Base Ethernet MAC Address          : c0:64:e4:21:c4:80
+Motherboard Assembly Number        : 73-18273-04
+Motherboard Serial Number          : FOC231815YL
+Model Revision Number              : A0
+Motherboard Revision Number        : A0
+Model Number                       : C9300-48T
+System Serial Number               : FOC2322U0Z4
+
+
+Switch Ports Model              SW Version        SW Image              Mode   
+------ ----- -----              ----------        ----------            ----   
+*    1 62    C9300-48T          16.6.6            CAT9K_IOSXE           INSTALL
+     2 62    C9300-48T          16.6.6            CAT9K_IOSXE           INSTALL
+     3 62    C9300-48T          16.6.6            CAT9K_IOSXE           INSTALL
+     4 62    C9300-48T          16.6.6            CAT9K_IOSXE           INSTALL
+     5 62    C9300-48T          16.6.6            CAT9K_IOSXE           INSTALL
+     6 62    C9300-48T          16.6.6            CAT9K_IOSXE           INSTALL
+
+
+Switch 02
+---------
+Switch uptime                      : 6 years, 29 weeks, 4 days, 2 hours, 35 minutes 
+
+Base Ethernet MAC Address          : c0:64:e4:21:d6:80
+Motherboard Assembly Number        : 73-18273-04
+Motherboard Serial Number          : FOC231815S4
+Model Revision Number              : A0
+Motherboard Revision Number        : A0
+Model Number                       : C9300-48T
+System Serial Number               : FCW2322D0U1
+
+Switch 03
+---------
+Switch uptime                      : 6 years, 29 weeks, 4 days, 2 hours, 47 minutes 
+
+Base Ethernet MAC Address          : c0:64:e4:21:bc:00
+Motherboard Assembly Number        : 73-18273-04
+Motherboard Serial Number          : FOC231815Z5
+Model Revision Number              : A0
+Motherboard Revision Number        : A0
+Model Number                       : C9300-48T
+System Serial Number               : FCW2322GHJB
+
+Switch 04
+---------
+Switch uptime                      : 6 years, 29 weeks, 4 days, 2 hours, 42 minutes 
+
+Base Ethernet MAC Address          : c0:64:e4:21:ce:80
+Motherboard Assembly Number        : 73-18273-04
+Motherboard Serial Number          : FOC23211RCS
+Model Revision Number              : A0
+Motherboard Revision Number        : A0
+Model Number                       : C9300-48T
+System Serial Number               : FCW2322C0W0
+
+Switch 05
+---------
+Switch uptime                      : 6 years, 29 weeks, 4 days, 2 hours, 39 minutes 
+
+Base Ethernet MAC Address          : c0:64:e4:21:c7:80
+Motherboard Assembly Number        : 73-18273-04
+Motherboard Serial Number          : FOC231815XR
+Model Revision Number              : A0
+Motherboard Revision Number        : A0
+Model Number                       : C9300-48T
+System Serial Number               : FOC2322U0YT
+
+Switch 06
+---------
+Switch uptime                      : 6 years, 29 weeks, 4 days, 2 hours, 35 minutes 
+
+Base Ethernet MAC Address          : c0:64:e4:21:67:80
+Motherboard Assembly Number        : 73-18273-04
+Motherboard Serial Number          : FOC231815KP
+Model Revision Number              : A0
+Motherboard Revision Number        : A0
+Model Number                       : C9300-48T
+System Serial Number               : FOC2322X0V6
+
+Configuration register is 0x102
+
+[2026-03-23 16:50:22] [INFO] ------------------------------------------------------------
+[2026-03-23 16:50:23] [INFO] >>> 命令 [3/7]: sh run
+[2026-03-23 16:50:25] [INFO] <<< 输出:
+Building configuration...
+
+Current configuration : 53222 bytes
+!
+! Last configuration change at 17:16:42 GMT Fri Feb 6 2026 by cicc
+! NVRAM config last updated at 17:16:43 GMT Fri Feb 6 2026 by cicc
+!
+version 16.6
+no service pad
+service timestamps debug datetime msec localtime
+service timestamps log datetime msec localtime
+service password-encryption
+no platform punt-keepalive disable-kernel-core
+!
+hostname WW4M5PUBSW1
+!
+!
+vrf definition Mgmt-vrf
+ !
+ address-family ipv4
+ exit-address-family
+ !
+ address-family ipv6
+ exit-address-family
+!
+enable password 7 094F670A1A574740592C2D1E
+!
+aaa new-model
+!
+!
+aaa group server tacacs+ ISE
+ server name cicc-tac
+ server name cicc-tac2
+ server name cicc-tac3
+!
+aaa authentication banner ^CCCC
+ISE server not available. Please use local account/password
+^C
+aaa authentication login default group tacacs+ local
+aaa authentication login no_tacacs none
+aaa authentication login local_login local
+aaa authentication login cons local group tacacs+
+aaa authentication enable default group tacacs+ enable
+aaa authorization exec default group tacacs+ local 
+!
+!
+!
+!
+!
+!
+aaa session-id common
+clock timezone GMT 8 0
+switch 1 provision c9300-48t
+switch 2 provision c9300-48t
+switch 3 provision c9300-48t
+switch 4 provision c9300-48t
+switch 5 provision c9300-48t
+switch 6 provision c9300-48t
+!
+!
+!
+!
+ip routing
+!
+!
+ip nbar http-services
+!
+ip domain name CICC
+!
+!
+!
+!
+!
+!
+!
+!
+!
+crypto pki trustpoint TP-self-signed-190980897
+ enrollment selfsigned
+ subject-name cn=IOS-Self-Signed-Certificate-190980897
+ revocation-check none
+ rsakeypair TP-self-signed-190980897
+!
+!
+crypto pki certificate chain TP-self-signed-190980897
+ certificate self-signed 01
+  3082032E 30820216 A0030201 02020101 300D0609 2A864886 F70D0101 05050030 
+  30312E30 2C060355 04031325 494F532D 53656C66 2D536967 6E65642D 43657274 
+  69666963 6174652D 31393039 38303839 37301E17 0D313930 38333030 35353531 
+  395A170D 32303031 30313030 30303030 5A303031 2E302C06 03550403 1325494F 
+  532D5365 6C662D53 69676E65 642D4365 72746966 69636174 652D3139 30393830 
+  38393730 82012230 0D06092A 864886F7 0D010101 05000382 010F0030 82010A02 
+  82010100 9085A252 9AB7B4BF DF8BABA8 BAF67B88 6E3FD9B8 2A33275E 16C4CEF2 
+  A250A696 89A6C597 A3D13D04 74DC2351 EC72B70A 98609734 53B2E5C3 33E24513 
+  03B6E735 207948B1 B3BE0EDF E97ED194 E03ED25C 0E60055F F686AB84 543B8EEC 
+  A52188D2 6C7DC26A 8D40534C 622FD1DE A688B7A3 476F80C0 3996F04B 083404E8 
+  65BACCD2 71B8E5A4 5104DEC5 5162B6C3 2AB8377A AEE0E896 1BA426D2 AC963A28 
+  7282B93D E8B425A5 4DD6F8F6 D304D2EA 3C0323C4 38B79AF2 2136F06B FB37EC41 
+  7B7FA553 BC303E80 90A066E7 997C8587 1F6CB68D AE54623C 7EFF15D9 C7DA7875 
+  51289824 B0062160 B3C7525A 4150E2E3 68FF2895 C784883F 055D63E6 AFDDAD7F 
+  68131AD3 02030100 01A35330 51300F06 03551D13 0101FF04 05300301 01FF301F 
+  0603551D 23041830 1680148B 8C79DEB9 88903DCD 0AD3488A 1B2B8D55 3EA3E630 
+  1D060355 1D0E0416 04148B8C 79DEB988 903DCD0A D3488A1B 2B8D553E A3E6300D 
+  06092A86 4886F70D 01010505 00038201 01007B83 D836B572 DCF92708 DA1F4D67 
+  A437A53A 731EE4EE 6F4C0B0E 713BB472 B3762F5C C9D78361 97C479EA 6265226F 
+  3E56D552 1308E023 85D4F6FA CF558939 F6572F15 CAA25B99 877FF543 AE786FCC 
+  431ACBA7 EA636DE8 EF09CAED 5434560E BCA14ED4 E0A87383 F2E6667D 57DF28EF 
+  592D93AF 01093D37 383100CD F49EFF0A E2F7D4CF 2C9BF24F 30D2627C 28AF8060 
+  CDA3764E 6743AE78 2B738414 F8DC554D D09C7C25 25DC35FC 4C619682 F1E568B8 
+  EC62AC70 863A629D 3D091526 DE929AC7 481FB4FD 8A2C237D EA5F1E60 55738290 
+  5C5F40BB 2C717D72 FA296674 64D989C8 EF4C99F4 B7AD6891 7C744D69 FDF1387C 
+  0D40C5C7 0340A097 47FD86BE 0E2F4222 2EA7
+  	quit
+!
+!
+!
+diagnostic bootup level minimal
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+file privilege 10
+errdisable recovery interval 14400
+!
+username ciccit privilege 15 secret 5 $1$b.a1$tQPGmnuGaNFvqBkzqKrqZ.
+!
+redundancy
+ mode sso
+!
+!
+transceiver type all
+ monitoring
+!
+!
+class-map match-any system-cpp-police-topology-control
+  description Topology control
+class-map match-any system-cpp-police-sw-forward
+  description Sw forwarding, L2 LVX data, LOGGING
+class-map match-any system-cpp-default
+  description DHCP Snooping, EWLC control, EWCL data 
+class-map match-any system-cpp-police-sys-data
+  description Learning cache ovfl, Crypto Control, Exception, EGR Exception, NFL SAMPLED DATA, RPF Failed
+class-map match-any system-cpp-police-punt-webauth
+  description Punt Webauth
+class-map match-any system-cpp-police-l2lvx-control
+  description L2 LVX control packets
+class-map match-any system-cpp-police-forus
+  description Forus Address resolution and Forus traffic
+class-map match-any system-cpp-police-multicast-end-station
+  description MCAST END STATION
+class-map match-any system-cpp-police-multicast
+  description Transit Traffic and MCAST Data
+class-map match-any system-cpp-police-l2-control
+  description L2 control
+class-map match-any system-cpp-police-dot1x-auth
+  description DOT1X Auth
+class-map match-any system-cpp-police-data
+  description ICMP redirect, ICMP_GEN and BROADCAST
+class-map match-any system-cpp-police-stackwise-virt-control
+  description Stackwise Virtual
+class-map match-any non-client-nrt-class
+class-map match-any system-cpp-police-routing-control
+  description Routing control
+class-map match-any system-cpp-police-protocol-snooping
+  description Protocol snooping
+class-map match-any system-cpp-police-system-critical
+  description System Critical and Gold
+!
+policy-map system-cpp-policy
+!
+! 
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface Port-channel20
+ switchport mode trunk
+!
+interface Port-channel30
+ switchport mode trunk
+!
+interface GigabitEthernet0/0
+ vrf forwarding Mgmt-vrf
+ no ip address
+ shutdown
+ speed 1000
+ negotiation auto
+!
+interface GigabitEthernet1/0/1
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/2
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/3
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/4
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/5
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/6
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/7
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/8
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/9
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/10
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/11
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/12
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/13
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/14
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/15
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/16
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/17
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/18
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/19
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/20
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/21
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/22
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/23
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/24
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/25
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/26
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/27
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/28
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/29
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/30
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/31
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/32
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/33
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/34
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/35
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/36
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/37
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/38
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/39
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/40
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/41
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/42
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/43
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/44
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/45
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/46
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/47
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/0/48
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet1/1/1
+!
+interface GigabitEthernet1/1/2
+!
+interface GigabitEthernet1/1/3
+!
+interface GigabitEthernet1/1/4
+!
+interface TenGigabitEthernet1/1/1
+ no switchport
+ ip address 10.80.254.78 255.255.255.252
+ ip ospf network point-to-point
+!
+interface TenGigabitEthernet1/1/2
+!
+interface TenGigabitEthernet1/1/3
+!
+interface TenGigabitEthernet1/1/4
+!
+interface TenGigabitEthernet1/1/5
+!
+interface TenGigabitEthernet1/1/6
+!
+interface TenGigabitEthernet1/1/7
+!
+interface TenGigabitEthernet1/1/8
+!
+interface FortyGigabitEthernet1/1/1
+!
+interface FortyGigabitEthernet1/1/2
+!
+interface GigabitEthernet2/0/1
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/2
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/3
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/4
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/5
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/6
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/7
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/8
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/9
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/10
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/11
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/12
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/13
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/14
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/15
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/16
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/17
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/18
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/19
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/20
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/21
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/22
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/23
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/24
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/25
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/26
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/27
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/28
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/29
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/30
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/31
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/32
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/33
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/34
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/35
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/36
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/37
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/38
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/39
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/40
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/41
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/42
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/43
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/44
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/45
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/46
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/47
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet2/0/48
+ switchport mode trunk
+ channel-group 20 mode on
+!
+interface GigabitEthernet2/1/1
+!
+interface GigabitEthernet2/1/2
+!
+interface GigabitEthernet2/1/3
+!
+interface GigabitEthernet2/1/4
+!
+interface TenGigabitEthernet2/1/1
+ no switchport
+ ip address 10.80.254.82 255.255.255.252
+ ip ospf network point-to-point
+!
+interface TenGigabitEthernet2/1/2
+!
+interface TenGigabitEthernet2/1/3
+!
+interface TenGigabitEthernet2/1/4
+!
+interface TenGigabitEthernet2/1/5
+!
+interface TenGigabitEthernet2/1/6
+!
+interface TenGigabitEthernet2/1/7
+!
+interface TenGigabitEthernet2/1/8
+!
+interface FortyGigabitEthernet2/1/1
+!
+interface FortyGigabitEthernet2/1/2
+!
+interface GigabitEthernet3/0/1
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/2
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/3
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/4
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/5
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/6
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/7
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/8
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/9
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/10
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/11
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/12
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/13
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/14
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/15
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/16
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/17
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/18
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/19
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/20
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/21
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/22
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/23
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/24
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/25
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/26
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/27
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/28
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/29
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/30
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/31
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/32
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/33
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/34
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/35
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/36
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/37
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/38
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/39
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/40
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/41
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/42
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/43
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/44
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/45
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/46
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/47
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet3/0/48
+ switchport mode trunk
+ channel-group 20 mode on
+!
+interface GigabitEthernet3/1/1
+!
+interface GigabitEthernet3/1/2
+!
+interface GigabitEthernet3/1/3
+!
+interface GigabitEthernet3/1/4
+!
+interface TenGigabitEthernet3/1/1
+!
+interface TenGigabitEthernet3/1/2
+!
+interface TenGigabitEthernet3/1/3
+!
+interface TenGigabitEthernet3/1/4
+!
+interface TenGigabitEthernet3/1/5
+!
+interface TenGigabitEthernet3/1/6
+!
+interface TenGigabitEthernet3/1/7
+!
+interface TenGigabitEthernet3/1/8
+!
+interface FortyGigabitEthernet3/1/1
+!
+interface FortyGigabitEthernet3/1/2
+!
+interface GigabitEthernet4/0/1
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/2
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/3
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/4
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/5
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/6
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/7
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/8
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/9
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/10
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/11
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/12
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/13
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/14
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/15
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/16
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/17
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/18
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/19
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/20
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/21
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/22
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/23
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/24
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/25
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/26
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/27
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/28
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/29
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/30
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/31
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/32
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/33
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/34
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/35
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/36
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/37
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/38
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/39
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/40
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/41
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/42
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/43
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/44
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/45
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/46
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/47
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/0/48
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet4/1/1
+!
+interface GigabitEthernet4/1/2
+!
+interface GigabitEthernet4/1/3
+!
+interface GigabitEthernet4/1/4
+!
+interface TenGigabitEthernet4/1/1
+!
+interface TenGigabitEthernet4/1/2
+!
+interface TenGigabitEthernet4/1/3
+!
+interface TenGigabitEthernet4/1/4
+!
+interface TenGigabitEthernet4/1/5
+!
+interface TenGigabitEthernet4/1/6
+!
+interface TenGigabitEthernet4/1/7
+!
+interface TenGigabitEthernet4/1/8
+!
+interface FortyGigabitEthernet4/1/1
+!
+interface FortyGigabitEthernet4/1/2
+!
+interface GigabitEthernet5/0/1
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/2
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/3
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/4
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/5
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/6
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/7
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/8
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/9
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/10
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/11
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/12
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/13
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/14
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/15
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/16
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/17
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/18
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/19
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/20
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/21
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/22
+ switchport access vlan 17
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/23
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/24
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/25
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/26
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/27
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/28
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/29
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/30
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/31
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/32
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/33
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/34
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/35
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/36
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/37
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/38
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/39
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/40
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/41
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/42
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/43
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/44
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/45
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/46
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/47
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet5/0/48
+ switchport mode trunk
+ channel-group 30 mode on
+!
+interface GigabitEthernet5/1/1
+!
+interface GigabitEthernet5/1/2
+!
+interface GigabitEthernet5/1/3
+!
+interface GigabitEthernet5/1/4
+!
+interface TenGigabitEthernet5/1/1
+!
+interface TenGigabitEthernet5/1/2
+!
+interface TenGigabitEthernet5/1/3
+!
+interface TenGigabitEthernet5/1/4
+!
+interface TenGigabitEthernet5/1/5
+!
+interface TenGigabitEthernet5/1/6
+!
+interface TenGigabitEthernet5/1/7
+!
+interface TenGigabitEthernet5/1/8
+!
+interface FortyGigabitEthernet5/1/1
+!
+interface FortyGigabitEthernet5/1/2
+!
+interface GigabitEthernet6/0/1
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/2
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/3
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/4
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/5
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/6
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/7
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/8
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/9
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/10
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/11
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/12
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/13
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/14
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/15
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/16
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/17
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/18
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/19
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/20
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/21
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/22
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/23
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/24
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/25
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/26
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/27
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/28
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/29
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/30
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/31
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/32
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/33
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/34
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/35
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/36
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/37
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/38
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/39
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/40
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/41
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/42
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/43
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/44
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/45
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/46
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/47
+ switchport access vlan 18
+ switchport mode access
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface GigabitEthernet6/0/48
+ switchport mode trunk
+ channel-group 30 mode on
+!
+interface GigabitEthernet6/1/1
+!
+interface GigabitEthernet6/1/2
+!
+interface GigabitEthernet6/1/3
+!
+interface GigabitEthernet6/1/4
+!
+interface TenGigabitEthernet6/1/1
+!
+interface TenGigabitEthernet6/1/2
+!
+interface TenGigabitEthernet6/1/3
+!
+interface TenGigabitEthernet6/1/4
+!
+interface TenGigabitEthernet6/1/5
+!
+interface TenGigabitEthernet6/1/6
+!
+interface TenGigabitEthernet6/1/7
+!
+interface TenGigabitEthernet6/1/8
+!
+interface FortyGigabitEthernet6/1/1
+!
+interface FortyGigabitEthernet6/1/2
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan17
+ ip address 10.80.17.1 255.255.255.0
+ ip helper-address 10.79.148.31
+ ip helper-address 10.79.148.32
+!
+interface Vlan18
+ ip address 10.80.18.1 255.255.255.0
+ ip helper-address 10.79.148.31
+ ip helper-address 10.79.148.32
+!
+interface Vlan124
+ ip address 10.124.2.1 255.255.255.0
+ ip access-group GA out
+!
+router ospf 10
+ router-id 10.80.17.1
+ network 10.80.17.0 0.0.0.255 area 404
+ network 10.80.18.0 0.0.0.255 area 404
+ network 10.80.254.76 0.0.0.3 area 404
+ network 10.80.254.80 0.0.0.3 area 404
+ network 10.124.2.0 0.0.0.255 area 404
+!
+ip forward-protocol nd
+no ip http server
+ip http authentication local
+no ip http secure-server
+ip ssh version 2
+!
+!
+ip access-list standard GA
+ permit 10.25.17.14
+ permit 10.80.28.75
+ permit 10.104.35.81
+ permit 10.104.35.82
+ permit 10.25.17.26
+ permit 10.80.28.94
+ permit 10.25.17.27
+ permit 10.104.35.91
+ permit 10.25.17.25
+ permit 10.104.35.92
+ permit 10.25.17.28
+ permit 10.25.17.29
+ permit 10.104.35.101
+ permit 203.93.118.162
+ permit 10.101.57.30
+ permit 10.113.240.250
+ permit 10.104.35.51
+ permit 10.22.149.251
+ permit 10.113.240.249
+ permit 10.104.35.50
+ permit 10.22.149.250
+ permit 10.113.240.248
+ permit 10.104.35.52
+ permit 10.22.149.252
+ permit 10.113.240.252
+ permit 10.113.240.247
+ permit 10.104.35.60
+ permit 10.22.149.244
+ permit 10.113.240.246
+ permit 10.113.240.245
+ permit 10.113.240.244
+ permit 10.113.240.8
+ permit 10.22.149.24
+ permit 10.22.149.23
+ permit 10.80.54.220
+ permit 10.110.160.122
+ permit 203.93.119.33
+ permit 10.104.35.140
+ permit 10.24.249.38
+ permit 10.51.227.10
+ permit 10.51.227.11
+ permit 10.51.227.12
+ permit 10.104.35.151
+ permit 10.104.35.150
+ permit 203.93.118.56
+ permit 192.168.142.63
+ permit 10.24.255.14
+ permit 192.168.142.12
+ permit 192.168.142.22
+ permit 10.30.199.8 0.0.0.3
+ permit 10.124.0.0 0.0.255.255
+ip access-list standard snmpacl
+ permit 10.25.17.14
+ permit 10.25.17.26
+ permit 10.25.17.27
+ permit 10.25.17.25
+ permit 10.25.17.28
+ permit 10.25.17.29
+ permit 10.22.149.249
+ permit 10.22.149.248
+ permit 10.22.149.251
+ permit 10.22.149.250
+ permit 10.22.149.252
+ permit 10.22.149.247
+ permit 192.168.241.21
+ permit 10.30.199.11
+ permit 192.168.142.63
+ permit 10.30.199.10
+ permit 10.30.199.9
+ permit 10.24.255.14
+ip access-list standard vtyacl
+ permit 10.25.17.14
+ permit 10.25.17.26
+ permit 10.25.17.27
+ permit 10.25.17.25
+ permit 192.168.142.250
+ permit 10.25.17.28
+ permit 10.25.17.29
+ permit 10.93.126.7
+ permit 203.93.118.162
+ permit 192.168.249.251
+ permit 192.168.249.250
+ permit 192.168.249.252
+ permit 10.113.240.250
+ permit 10.113.240.249
+ permit 10.113.240.248
+ permit 10.113.240.252
+ permit 10.93.74.101
+ permit 10.113.240.247
+ permit 10.22.149.244
+ permit 10.113.240.246
+ permit 10.113.240.245
+ permit 10.113.240.244
+ permit 10.113.240.8
+ permit 10.112.249.5
+ permit 10.112.249.4
+ permit 192.168.241.21
+ permit 10.50.163.10
+ permit 10.93.113.191
+ permit 203.93.118.95
+ permit 192.168.142.63
+ permit 10.24.255.14
+ permit 192.168.142.12
+ permit 192.168.142.22
+ permit 192.168.142.21
+!
+logging trap warnings
+logging source-interface Vlan17
+logging host 192.168.22.97
+logging host 10.24.255.14
+logging host 10.25.17.14
+logging host 10.25.17.36
+logging host 10.24.249.38
+access-list 99 permit 192.168.70.1
+!
+snmp-server community TopSec24501 RO snmpacl
+tacacs-server directed-request
+tacacs server cicc-tac
+ address ipv4 203.93.118.162
+ key 7 14141B180F0B
+tacacs server cicc-tac2
+ address ipv4 10.22.149.244
+ key 7 01100F175804
+tacacs server cicc-tac3
+ address ipv4 10.113.240.8
+ key 7 1511021F0725
+!
+!
+!
+!
+control-plane
+ service-policy input system-cpp-policy
+!
+privilege exec level 10 show running-config view full
+privilege exec level 10 show running-config view
+privilege exec level 10 show running-config
+privilege exec level 10 show logging
+privilege exec level 10 show
+!
+line con 0
+ exec-timeout 15 0
+ privilege level 15
+ logging synchronous
+ login authentication cons
+ stopbits 1
+line vty 0 4
+ access-class vtyacl in
+ exec-timeout 5 0
+ transport input ssh
+line vty 5 31
+ access-class vtyacl in
+ exec-timeout 5 0
+ transport input ssh
+!
+ntp access-group peer 99
+ntp server 192.168.70.1
+!
+!
+!
+!
+!
+!
+end
+
+[2026-03-23 16:50:25] [INFO] ------------------------------------------------------------
+[2026-03-23 16:50:26] [INFO] >>> 命令 [4/7]: sh ip access list
+[2026-03-23 16:50:27] [INFO] <<< 输出: (无输出)
+[2026-03-23 16:50:27] [INFO] ------------------------------------------------------------
+[2026-03-23 16:50:28] [INFO] >>> 命令 [5/7]: sh ip int b
+[2026-03-23 16:50:29] [INFO] <<< 输出:
+Interface              IP-Address      OK? Method Status                Protocol
+Vlan1                  unassigned      YES unset  administratively down down    
+Vlan17                 10.80.17.1      YES manual up                    up      
+Vlan18                 10.80.18.1      YES manual up                    up      
+Vlan124                10.124.2.1      YES manual up                    up      
+GigabitEthernet0/0     unassigned      YES unset  administratively down down    
+GigabitEthernet1/0/1   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/2   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/3   unassigned      YES unset  up                    up      
+GigabitEthernet1/0/4   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/5   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/6   unassigned      YES unset  up                    up      
+GigabitEthernet1/0/7   unassigned      YES unset  up                    up      
+GigabitEthernet1/0/8   unassigned      YES unset  down                  down    
+GigabitEthernet1/0/9   unassigned      YES unset  up                    up      
+GigabitEthernet1/0/10  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/11  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/12  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/13  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/14  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/15  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/16  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/17  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/18  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/19  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/20  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/21  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/22  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/23  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/24  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/25  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/26  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/27  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/28  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/29  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/30  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/31  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/32  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/33  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/34  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/35  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/36  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/37  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/38  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/39  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/40  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/41  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/42  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/43  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/44  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/45  unassigned      YES unset  up                    up      
+GigabitEthernet1/0/46  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/47  unassigned      YES unset  down                  down    
+GigabitEthernet1/0/48  unassigned      YES unset  down                  down    
+GigabitEthernet1/1/1   unassigned      YES unset  down                  down    
+GigabitEthernet1/1/2   unassigned      YES unset  down                  down    
+GigabitEthernet1/1/3   unassigned      YES unset  down                  down    
+GigabitEthernet1/1/4   unassigned      YES unset  down                  down    
+Te1/1/1                10.80.254.78    YES manual up                    up      
+Te1/1/2                unassigned      YES unset  down                  down    
+Te1/1/3                unassigned      YES unset  down                  down    
+Te1/1/4                unassigned      YES unset  down                  down    
+Te1/1/5                unassigned      YES unset  down                  down    
+Te1/1/6                unassigned      YES unset  down                  down    
+Te1/1/7                unassigned      YES unset  down                  down    
+Te1/1/8                unassigned      YES unset  down                  down    
+Fo1/1/1                unassigned      YES unset  down                  down    
+Fo1/1/2                unassigned      YES unset  down                  down    
+GigabitEthernet2/0/1   unassigned      YES unset  down                  down    
+GigabitEthernet2/0/2   unassigned      YES unset  up                    up      
+GigabitEthernet2/0/3   unassigned      YES unset  down                  down    
+GigabitEthernet2/0/4   unassigned      YES unset  down                  down    
+GigabitEthernet2/0/5   unassigned      YES unset  up                    up      
+GigabitEthernet2/0/6   unassigned      YES unset  down                  down    
+GigabitEthernet2/0/7   unassigned      YES unset  down                  down    
+GigabitEthernet2/0/8   unassigned      YES unset  down                  down    
+GigabitEthernet2/0/9   unassigned      YES unset  down                  down    
+GigabitEthernet2/0/10  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/11  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/12  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/13  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/14  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/15  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/16  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/17  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/18  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/19  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/20  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/21  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/22  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/23  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/24  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/25  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/26  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/27  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/28  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/29  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/30  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/31  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/32  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/33  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/34  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/35  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/36  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/37  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/38  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/39  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/40  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/41  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/42  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/43  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/44  unassigned      YES unset  up                    up      
+GigabitEthernet2/0/45  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/46  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/47  unassigned      YES unset  down                  down    
+GigabitEthernet2/0/48  unassigned      YES unset  up                    up      
+GigabitEthernet2/1/1   unassigned      YES unset  down                  down    
+GigabitEthernet2/1/2   unassigned      YES unset  down                  down    
+GigabitEthernet2/1/3   unassigned      YES unset  down                  down    
+GigabitEthernet2/1/4   unassigned      YES unset  down                  down    
+Te2/1/1                10.80.254.82    YES manual up                    up      
+Te2/1/2                unassigned      YES unset  down                  down    
+Te2/1/3                unassigned      YES unset  down                  down    
+Te2/1/4                unassigned      YES unset  down                  down    
+Te2/1/5                unassigned      YES unset  down                  down    
+Te2/1/6                unassigned      YES unset  down                  down    
+Te2/1/7                unassigned      YES unset  down                  down    
+Te2/1/8                unassigned      YES unset  down                  down    
+Fo2/1/1                unassigned      YES unset  down                  down    
+Fo2/1/2                unassigned      YES unset  down                  down    
+GigabitEthernet3/0/1   unassigned      YES unset  up                    up      
+GigabitEthernet3/0/2   unassigned      YES unset  down                  down    
+GigabitEthernet3/0/3   unassigned      YES unset  up                    up      
+GigabitEthernet3/0/4   unassigned      YES unset  down                  down    
+GigabitEthernet3/0/5   unassigned      YES unset  up                    up      
+GigabitEthernet3/0/6   unassigned      YES unset  down                  down    
+GigabitEthernet3/0/7   unassigned      YES unset  down                  down    
+GigabitEthernet3/0/8   unassigned      YES unset  up                    up      
+GigabitEthernet3/0/9   unassigned      YES unset  down                  down    
+GigabitEthernet3/0/10  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/11  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/12  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/13  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/14  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/15  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/16  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/17  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/18  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/19  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/20  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/21  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/22  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/23  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/24  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/25  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/26  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/27  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/28  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/29  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/30  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/31  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/32  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/33  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/34  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/35  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/36  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/37  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/38  unassigned      YES unset  up                    up      
+GigabitEthernet3/0/39  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/40  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/41  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/42  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/43  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/44  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/45  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/46  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/47  unassigned      YES unset  down                  down    
+GigabitEthernet3/0/48  unassigned      YES unset  up                    up      
+GigabitEthernet3/1/1   unassigned      YES unset  down                  down    
+GigabitEthernet3/1/2   unassigned      YES unset  down                  down    
+GigabitEthernet3/1/3   unassigned      YES unset  down                  down    
+GigabitEthernet3/1/4   unassigned      YES unset  down                  down    
+Te3/1/1                unassigned      YES unset  down                  down    
+Te3/1/2                unassigned      YES unset  down                  down    
+Te3/1/3                unassigned      YES unset  down                  down    
+Te3/1/4                unassigned      YES unset  down                  down    
+Te3/1/5                unassigned      YES unset  down                  down    
+Te3/1/6                unassigned      YES unset  down                  down    
+Te3/1/7                unassigned      YES unset  down                  down    
+Te3/1/8                unassigned      YES unset  down                  down    
+Fo3/1/1                unassigned      YES unset  down                  down    
+Fo3/1/2                unassigned      YES unset  down                  down    
+GigabitEthernet4/0/1   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/2   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/3   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/4   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/5   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/6   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/7   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/8   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/9   unassigned      YES unset  down                  down    
+GigabitEthernet4/0/10  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/11  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/12  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/13  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/14  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/15  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/16  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/17  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/18  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/19  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/20  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/21  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/22  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/23  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/24  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/25  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/26  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/27  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/28  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/29  unassigned      YES unset  up                    up      
+GigabitEthernet4/0/30  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/31  unassigned      YES unset  up                    up      
+GigabitEthernet4/0/32  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/33  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/34  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/35  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/36  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/37  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/38  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/39  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/40  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/41  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/42  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/43  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/44  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/45  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/46  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/47  unassigned      YES unset  down                  down    
+GigabitEthernet4/0/48  unassigned      YES unset  down                  down    
+GigabitEthernet4/1/1   unassigned      YES unset  down                  down    
+GigabitEthernet4/1/2   unassigned      YES unset  down                  down    
+GigabitEthernet4/1/3   unassigned      YES unset  down                  down    
+GigabitEthernet4/1/4   unassigned      YES unset  down                  down    
+Te4/1/1                unassigned      YES unset  down                  down    
+Te4/1/2                unassigned      YES unset  down                  down    
+Te4/1/3                unassigned      YES unset  down                  down    
+Te4/1/4                unassigned      YES unset  down                  down    
+Te4/1/5                unassigned      YES unset  down                  down    
+Te4/1/6                unassigned      YES unset  down                  down    
+Te4/1/7                unassigned      YES unset  down                  down    
+Te4/1/8                unassigned      YES unset  down                  down    
+Fo4/1/1                unassigned      YES unset  down                  down    
+Fo4/1/2                unassigned      YES unset  down                  down    
+GigabitEthernet5/0/1   unassigned      YES unset  down                  down    
+GigabitEthernet5/0/2   unassigned      YES unset  down                  down    
+GigabitEthernet5/0/3   unassigned      YES unset  up                    up      
+GigabitEthernet5/0/4   unassigned      YES unset  down                  down    
+GigabitEthernet5/0/5   unassigned      YES unset  down                  down    
+GigabitEthernet5/0/6   unassigned      YES unset  down                  down    
+GigabitEthernet5/0/7   unassigned      YES unset  down                  down    
+GigabitEthernet5/0/8   unassigned      YES unset  down                  down    
+GigabitEthernet5/0/9   unassigned      YES unset  down                  down    
+GigabitEthernet5/0/10  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/11  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/12  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/13  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/14  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/15  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/16  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/17  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/18  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/19  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/20  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/21  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/22  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/23  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/24  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/25  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/26  unassigned      YES unset  up                    up      
+GigabitEthernet5/0/27  unassigned      YES unset  up                    up      
+GigabitEthernet5/0/28  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/29  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/30  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/31  unassigned      YES unset  up                    up      
+GigabitEthernet5/0/32  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/33  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/34  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/35  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/36  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/37  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/38  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/39  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/40  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/41  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/42  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/43  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/44  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/45  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/46  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/47  unassigned      YES unset  down                  down    
+GigabitEthernet5/0/48  unassigned      YES unset  up                    up      
+GigabitEthernet5/1/1   unassigned      YES unset  down                  down    
+GigabitEthernet5/1/2   unassigned      YES unset  down                  down    
+GigabitEthernet5/1/3   unassigned      YES unset  down                  down    
+GigabitEthernet5/1/4   unassigned      YES unset  down                  down    
+Te5/1/1                unassigned      YES unset  down                  down    
+Te5/1/2                unassigned      YES unset  down                  down    
+Te5/1/3                unassigned      YES unset  down                  down    
+Te5/1/4                unassigned      YES unset  down                  down    
+Te5/1/5                unassigned      YES unset  down                  down    
+Te5/1/6                unassigned      YES unset  down                  down    
+Te5/1/7                unassigned      YES unset  down                  down    
+Te5/1/8                unassigned      YES unset  down                  down    
+Fo5/1/1                unassigned      YES unset  down                  down    
+Fo5/1/2                unassigned      YES unset  down                  down    
+GigabitEthernet6/0/1   unassigned      YES unset  down                  down    
+GigabitEthernet6/0/2   unassigned      YES unset  down                  down    
+GigabitEthernet6/0/3   unassigned      YES unset  down                  down    
+GigabitEthernet6/0/4   unassigned      YES unset  down                  down    
+GigabitEthernet6/0/5   unassigned      YES unset  down                  down    
+GigabitEthernet6/0/6   unassigned      YES unset  down                  down    
+GigabitEthernet6/0/7   unassigned      YES unset  up                    up      
+GigabitEthernet6/0/8   unassigned      YES unset  down                  down    
+GigabitEthernet6/0/9   unassigned      YES unset  up                    up      
+GigabitEthernet6/0/10  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/11  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/12  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/13  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/14  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/15  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/16  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/17  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/18  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/19  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/20  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/21  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/22  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/23  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/24  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/25  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/26  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/27  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/28  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/29  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/30  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/31  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/32  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/33  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/34  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/35  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/36  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/37  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/38  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/39  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/40  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/41  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/42  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/43  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/44  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/45  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/46  unassigned      YES unset  up                    up      
+GigabitEthernet6/0/47  unassigned      YES unset  down                  down    
+GigabitEthernet6/0/48  unassigned      YES unset  up                    up      
+GigabitEthernet6/1/1   unassigned      YES unset  down                  down    
+GigabitEthernet6/1/2   unassigned      YES unset  down                  down    
+GigabitEthernet6/1/3   unassigned      YES unset  down                  down    
+GigabitEthernet6/1/4   unassigned      YES unset  down                  down    
+Te6/1/1                unassigned      YES unset  down                  down    
+Te6/1/2                unassigned      YES unset  down                  down    
+Te6/1/3                unassigned      YES unset  down                  down    
+Te6/1/4                unassigned      YES unset  down                  down    
+Te6/1/5                unassigned      YES unset  down                  down    
+Te6/1/6                unassigned      YES unset  down                  down    
+Te6/1/7                unassigned      YES unset  down                  down    
+Te6/1/8                unassigned      YES unset  down                  down    
+Fo6/1/1                unassigned      YES unset  down                  down    
+Fo6/1/2                unassigned      YES unset  down                  down    
+Port-channel20         unassigned      YES unset  up                    up      
+Port-channel30         unassigned      YES unset  up                    up      
+[2026-03-23 16:50:29] [INFO] ------------------------------------------------------------
+[2026-03-23 16:50:30] [INFO] >>> 命令 [6/7]: sh int statu
+[2026-03-23 16:50:31] [INFO] <<< 输出:
+
+Port      Name               Status       Vlan       Duplex  Speed Type 
+Gi1/0/1                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/2                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/3                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/4                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/5                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/6                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/7                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/8                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/9                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/10                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/11                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/12                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/13                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/14                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/15                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/16                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/17                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/18                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/19                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/20                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/21                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/22                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/23                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/24                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/25                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/26                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi1/0/27                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/28                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/29                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/30                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/31                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi1/0/32                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/33                     connected    17         a-full   a-10 10/100/1000BaseTX
+Gi1/0/34                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/35                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/36                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/37                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/38                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/39                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/40                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/41                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/42                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/43                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/44                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/45                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi1/0/46                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/47                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi1/0/48                     notconnect   1            auto   auto 10/100/1000BaseTX
+Te1/1/1                      connected    routed       full    10G SFP-10GBase-LR
+Te1/1/2                      notconnect   1            auto   auto unknown
+Te1/1/3                      notconnect   1            auto   auto unknown
+Te1/1/4                      notconnect   1            auto   auto unknown
+Te1/1/5                      notconnect   1            auto   auto unknown
+Te1/1/6                      notconnect   1            auto   auto unknown
+Te1/1/7                      notconnect   1            auto   auto unknown
+Te1/1/8                      notconnect   1            auto   auto unknown
+Gi2/0/1                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/2                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/3                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/4                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/5                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/6                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/7                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/8                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/9                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/10                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/11                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/12                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/13                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/14                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/15                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/16                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/17                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/18                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/19                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/20                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/21                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/22                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/23                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/24                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/25                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/26                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/27                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/28                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/29                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi2/0/30                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/31                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi2/0/32                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/33                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/34                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/35                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/36                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi2/0/37                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/38                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/39                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi2/0/40                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/41                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi2/0/42                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/43                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/44                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi2/0/45                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi2/0/46                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/47                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi2/0/48                     connected    trunk      a-full a-1000 10/100/1000BaseTX
+Te2/1/1                      connected    routed       full    10G SFP-10GBase-LR
+Te2/1/2                      notconnect   1            auto   auto unknown
+Te2/1/3                      notconnect   1            auto   auto unknown
+Te2/1/4                      notconnect   1            auto   auto unknown
+Te2/1/5                      notconnect   1            auto   auto unknown
+Te2/1/6                      notconnect   1            auto   auto unknown
+Te2/1/7                      notconnect   1            auto   auto unknown
+Te2/1/8                      notconnect   1            auto   auto unknown
+Gi3/0/1                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/2                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/3                      connected    17         a-full   a-10 10/100/1000BaseTX
+Gi3/0/4                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/5                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/6                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/7                      notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/8                      connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/9                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi3/0/10                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/11                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/12                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/13                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi3/0/14                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/15                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi3/0/16                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/17                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/18                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/19                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/20                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/21                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/22                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/23                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/24                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/25                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/26                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/27                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/28                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi3/0/29                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi3/0/30                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi3/0/31                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/32                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/33                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/34                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/35                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/36                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/37                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/38                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi3/0/39                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/40                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi3/0/41                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi3/0/42                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/43                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/44                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/45                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/46                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/47                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi3/0/48                     connected    trunk      a-full a-1000 10/100/1000BaseTX
+Gi4/0/1                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/2                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/3                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/4                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/5                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/6                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/7                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/8                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/9                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/10                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/11                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/12                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/13                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/14                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/15                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/16                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/17                     err-disabled 18           auto   auto 10/100/1000BaseTX
+Gi4/0/18                     err-disabled 18           auto   auto 10/100/1000BaseTX
+Gi4/0/19                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/20                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/21                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/22                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/23                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/24                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/25                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/26                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/27                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/28                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi4/0/29                     connected    17         a-full a-1000 10/100/1000BaseTX
+Gi4/0/30                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/31                     connected    18         a-full  a-100 10/100/1000BaseTX
+Gi4/0/32                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/33                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/34                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/35                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/36                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/37                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/38                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/39                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/40                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/41                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/42                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/43                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/44                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/45                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/46                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/47                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi4/0/48                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/1                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/2                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/3                      connected    18         a-full a-1000 10/100/1000BaseTX
+Gi5/0/4                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/5                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/6                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/7                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/8                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/9                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/10                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/11                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/12                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/13                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/14                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/15                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/16                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/17                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/18                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/19                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/20                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/21                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/22                     notconnect   17           auto   auto 10/100/1000BaseTX
+Gi5/0/23                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/24                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/25                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/26                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi5/0/27                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi5/0/28                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/29                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/30                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/31                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi5/0/32                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/33                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/34                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/35                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/36                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/37                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/38                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/39                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/40                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/41                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/42                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/43                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/44                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/45                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/46                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/47                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi5/0/48                     connected    trunk      a-full a-1000 10/100/1000BaseTX
+Gi6/0/1                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/2                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/3                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/4                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/5                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/6                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/7                      connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/8                      notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/9                      connected    18         a-full  a-100 10/100/1000BaseTX
+Gi6/0/10                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/11                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/12                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/13                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/14                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/15                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/16                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/17                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/18                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/19                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/20                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/21                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/22                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/23                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/24                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/25                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/26                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/27                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/28                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/29                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/30                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/31                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/32                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/33                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/34                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/35                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/36                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/37                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/38                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/39                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/40                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/41                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/42                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/43                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/44                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/45                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/46                     connected    18         a-full a-1000 10/100/1000BaseTX
+Gi6/0/47                     notconnect   18           auto   auto 10/100/1000BaseTX
+Gi6/0/48                     connected    trunk      a-full a-1000 10/100/1000BaseTX
+Po20                         connected    trunk      a-full a-1000 
+Po30                         connected    trunk      a-full a-1000 
+[2026-03-23 16:50:31] [INFO] ------------------------------------------------------------
+[2026-03-23 16:50:32] [INFO] >>> 命令 [7/7]: exit
+[2026-03-23 16:50:33] [INFO] <<< 输出:
+exit
+
+[2026-03-23 16:50:33] [INFO] ------------------------------------------------------------
+[2026-03-23 16:50:33] [INFO] ============================================================
+[2026-03-23 16:50:33] [INFO] 所有命令执行完成
+[2026-03-23 16:50:33] [INFO] SSH连接已关闭
